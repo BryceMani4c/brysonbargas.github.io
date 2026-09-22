@@ -1,467 +1,678 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Bryson Bargas — CS Student, Builder, Lifter</title>
-  <meta name="description" content="Portfolio of Bryson Bargas — Computer Science student with experience in software, databases, and engineering design.">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Portfolio of Bryson Bargas — CS student at Tennessee Tech building across software, hardware, and engineering design.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#E9E5DC">
 
-  <!-- Preconnects for fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="styles.css?v=2026-04-22">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f97316'/%3E%3Cstop offset='1' stop-color='%23ef4444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Space Grotesk,sans-serif' font-size='30' font-weight='700' fill='url(%23g)'%3EBB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%232E5E3E'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='800' fill='%23E9E5DC'%3EBB%3C/text%3E%3C/svg%3E">
 </head>
-
 <body>
-  <!-- Animated background layer -->
-  <div class="bg-mesh" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-    <div class="grain"></div>
-  </div>
+  <a href="#main" class="skip-link">Skip to main content</a>
 
-  <!-- Scroll progress bar -->
-  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+  <div class="layout" id="top">
 
-  <!-- Top navigation -->
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner">
-      <a href="#top" class="brand" aria-label="Bryson Bargas — home">
-        <span class="brand-mark">BB</span>
-        <span class="brand-text">
+    <!-- ═══════════════════════════════════════
+         LEFT SIDEBAR — Navigation
+    ════════════════════════════════════════ -->
+    <aside class="sidebar-left" aria-label="Site navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">BB</div>
+        <div class="brand-text">
           <span class="brand-name">Bryson Bargas</span>
-          <span class="brand-sub">brycemani4c</span>
-        </span>
-      </a>
+          <span class="brand-handle mono">brycemani4c</span>
+        </div>
+      </div>
 
-      <nav class="main-nav" aria-label="Primary">
-        <a href="#projects" data-nav>Projects</a>
-        <a href="#experience" data-nav>Experience</a>
-        <a href="#skills" data-nav>Skills</a>
-        <a href="#certifications" data-nav>Awards</a>
-        <a href="#connect" data-nav>Connect</a>
+      <nav class="side-nav" aria-label="Primary">
+        <a href="#hero"          class="nav-item active" data-section="hero">
+          <span class="nav-num mono">00</span><span class="nav-label mono">OVERVIEW</span>
+        </a>
+        <a href="#projects"      class="nav-item" data-section="projects">
+          <span class="nav-num mono">01</span><span class="nav-label mono">PROJECTS</span>
+        </a>
+        <a href="#experience"    class="nav-item" data-section="experience">
+          <span class="nav-num mono">02</span><span class="nav-label mono">WORK</span>
+        </a>
+        <a href="#skills"        class="nav-item" data-section="skills">
+          <span class="nav-num mono">03</span><span class="nav-label mono">SKILLS</span>
+        </a>
+        <a href="#certifications" class="nav-item" data-section="certifications">
+          <span class="nav-num mono">04</span><span class="nav-label mono">AWARDS</span>
+        </a>
+        <a href="#connect"       class="nav-item" data-section="connect">
+          <span class="nav-num mono">05</span><span class="nav-label mono">CONNECT</span>
+        </a>
       </nav>
 
-    </div>
-  </header>
+      <footer class="sidebar-foot">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <span class="mono">© <span id="year">2026</span></span>
+      </footer>
+    </aside>
 
-  <a id="top" aria-hidden="true"></a>
+    <!-- ═══════════════════════════════════════
+         MAIN CONTENT
+    ════════════════════════════════════════ -->
+    <main id="main" class="main-content">
 
-  <main>
-    <!-- ========== HERO ========== -->
-    <section class="hero" id="hero">
-      <div class="hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow">
-            <span class="dot"></span> Available for internships &amp; collabs
+      <!-- ── HERO ──────────────────────────── -->
+      <section id="hero" class="section section-hero">
+        <div class="hero-inner">
+
+          <div class="hero-copy">
+            <div class="eyebrow mono">
+              <span class="status-dot" aria-hidden="true"></span>
+              ACTIVE_SYSTEM
+              <span class="eyebrow-sep" aria-hidden="true">·</span>
+              AVAILABLE FOR INTERNSHIPS
+            </div>
+
+            <h1 class="hero-title">
+              <span class="title-line">BRYSON</span>
+              <span class="title-line accent">BARGAS.</span>
+            </h1>
+
+            <p class="hero-desc">
+              Computer Science student building across software, databases, and engineering design.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                Explore Projects <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+              <a href="#connect" class="btn btn-ghost">Get in Touch</a>
+            </div>
+
+            <div class="hero-stats" aria-label="Quick stats">
+              <div class="stat-block">
+                <span class="stat-val mono" data-count="9">0</span>
+                <span class="stat-key mono">PROJ_SHIPPED</span>
+              </div>
+              <span class="stat-rule" aria-hidden="true"></span>
+              <div class="stat-block">
+                <span class="stat-val mono" data-count="5">0</span>
+                <span class="stat-key mono">ROLES_HELD</span>
+              </div>
+              <span class="stat-rule" aria-hidden="true"></span>
+              <div class="stat-block">
+                <span class="stat-val mono" data-count="8">0</span>
+                <span class="stat-key mono">YRS_LEAD</span>
+              </div>
+            </div>
           </div>
-          <h1 class="hero-title">
-            <span class="line">Bryson</span>
-            <span class="line gradient-text">Bargas.</span>
-          </h1>
-          <p class="hero-tag">
-            Computer Science student building across
-            <span class="chip">software</span>
-            <span class="chip">databases</span>
-            <span class="chip">engineering design</span>
-            — with the same grit I bring to the weight room.
-          </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn primary">
-              <i class="fa-solid fa-folder-open"></i> See my work
-            </a>
-            <a href="#connect" class="btn ghost">
-              <i class="fa-solid fa-paper-plane"></i> Get in touch
-            </a>
+
+          <div class="hero-viz" aria-hidden="true">
+            <canvas id="nodeCanvas"></canvas>
+            <span class="viz-caption mono">SKILL_NETWORK · ACTIVE</span>
           </div>
-          <ul class="hero-stats">
-            <li><strong>7+</strong><span>Projects shipped</span></li>
-            <li><strong>5+</strong><span>Roles held</span></li>
-            <li><strong>8+</strong><span>Years of Leadership experience</span></li>
-          </ul>
+
         </div>
+      </section>
 
-        <div class="hero-portrait reveal">
-          <div class="portrait-frame">
-            <img src="assets/profile.jpg" alt="Portrait of Bryson Bargas" class="portrait-img">
-            <div class="portrait-ring" aria-hidden="true"></div>
-            <div class="portrait-badge" aria-hidden="true">
-              <i class="fa-solid fa-dumbbell"></i>
+      <!-- ── PROJECTS ───────────────────────── -->
+      <section id="projects" class="section">
+        <header class="section-head">
+          <span class="section-eyebrow mono">01 / PROJECTS</span>
+          <h2 class="section-title">Hardware, software, and everything in between.</h2>
+          <p class="section-sub">Click any card to view the repo.</p>
+        </header>
+
+        <div class="card-grid">
+
+          <!-- Featured: spans 2 cols -->
+          <a href="https://github.com/BryceMani4c/X-Vision" target="_blank" rel="noopener" class="card card-featured reveal">
+            <div class="card-media">
+              <img src="assets/XVisionPrototype.jpg" alt="X-Vision smart football helmet prototype" loading="lazy">
+              <span class="card-badge mono">FLAGSHIP</span>
             </div>
-          </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_003 · Hardware / Embedded</span>
+              <h3>X-Vision — Smart Football Helmet</h3>
+              <p>Prototype helmet that detects undiagnosed concussions with onboard sensors and a Pi-based processing pipeline.</p>
+              <div class="tags">
+                <span>Raspberry Pi</span><span>Python</span><span>CAD</span><span>Circuitry</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/Resume-Crafter" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-resume-crafter.jpg" alt="Resume Crafter web app" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_009 · Web / Full-Stack</span>
+              <h3>Resume Crafter</h3>
+              <p>Node.js + Express on SQLite with AI-powered summary and bullet-point suggestions via Google Gemini.</p>
+              <div class="tags">
+                <span>Node.js</span><span>Express</span><span>SQLite</span><span>Gemini AI</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/CVRP_Greedy_vs_ClarkeWright_vs_LocalSearch_Synthetic" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-cvrp.png" alt="CVRP Algorithm Comparison chart" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_008 · Algorithms</span>
+              <h3>CVRP Algorithm Comparison</h3>
+              <p>Empirical study of Greedy, Clarke-Wright Savings, and 2-opt Local Search on the Solomon Benchmark.</p>
+              <div class="tags">
+                <span>C++</span><span>Algorithms</span><span>Heuristics</span><span>Benchmarking</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/Cookeville-Weather-Data-Aggregation-Analysis" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-weather.jpg" alt="Cookeville Weather Analyzer" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_005 · Pipeline / CI</span>
+              <h3>Cookeville Weather Analyzer</h3>
+              <p>Multi-language pipeline — Shell, C++, Python — that aggregates, formats, and visualizes weather data via GitHub Actions.</p>
+              <div class="tags">
+                <span>Shell</span><span>C++</span><span>Python</span><span>CI/CD</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/Frequency-Analyzer" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-frequency.jpg" alt="Frequency Analyzer" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_006 · DevOps</span>
+              <h3>Frequency Analyzer</h3>
+              <p>Word-frequency tool wrapped in real DevOps — CMake, unit tests, a shell test runner, and GitHub Actions CI.</p>
+              <div class="tags">
+                <span>C++</span><span>CMake</span><span>GitHub Actions</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/ParkingGarageSimulator" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-parking.jpg" alt="Parking Garage Simulator" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_004 · Simulation</span>
+              <h3>Parking Garage Simulator</h3>
+              <p>Build and manage lots to maximize profit — C++ sim backed by linked-list data structures.</p>
+              <div class="tags">
+                <span>C++</span><span>Linked List</span><span>Simulation</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/VideoGame-Library" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-VideoGame-Library.jpg" alt="Video Game Library" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_007 · Systems</span>
+              <h3>Video Game Library</h3>
+              <p>C++ program that manages a collection — add, remove, search titles on clean data structures.</p>
+              <div class="tags">
+                <span>C++</span><span>Data Structures</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/Nitrous-Racing" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-nrc.jpg" alt="Nitrous Racing Connections" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_001 · CAD / Manufacturing</span>
+              <h3>Nitrous Racing Connections</h3>
+              <p>Updated legacy 3D models and designed nitrous injectors + accompanying parts for production.</p>
+              <div class="tags">
+                <span>Fusion 360</span><span>Inventor</span><span>CAD</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://github.com/BryceMani4c/DND-Dice-Tower" target="_blank" rel="noopener" class="card reveal">
+            <div class="card-media">
+              <img src="assets/proj-dnd.jpg" alt="DND Dice Tower" loading="lazy">
+              <span class="card-badge mono">VIEW REPO <span class="badge-arrow">↗</span></span>
+            </div>
+            <div class="card-body">
+              <span class="card-meta mono">PROJ_002 · CAD / Hobbyist</span>
+              <h3>D&amp;D Dice Tower</h3>
+              <p>A hobbyist build — cosmetic, tactile, and a fun excuse to model cleaner parts in Fusion.</p>
+              <div class="tags">
+                <span>Fusion 360</span><span>Inventor</span><span>CAD</span>
+              </div>
+            </div>
+          </a>
+
         </div>
-      </div>
+      </section>
 
-      <a href="#projects" class="scroll-hint" aria-label="Scroll to projects">
-        <span></span>
-      </a>
-    </section>
+      <!-- ── EXPERIENCE ─────────────────────── -->
+      <section id="experience" class="section">
+        <header class="section-head">
+          <span class="section-eyebrow mono">02 / WORK &amp; LEADERSHIP</span>
+          <h2 class="section-title">Places that taught me to lead, ship, and stay steady under pressure.</h2>
+        </header>
 
-    <!-- ========== PROJECTS ========== -->
-    <section id="projects" class="section">
-      <header class="section-head reveal">
-        <span class="section-num">01</span>
-        <div>
-          <h2 class="section-title">Projects</h2>
-          <p class="section-sub">Hardware, software, and everything in between. Click any card to view the repo.</p>
+        <div class="timeline">
+
+          <div class="tl-item reveal">
+            <div class="tl-spine" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-body">
+                <span class="tl-when mono">AUG 2026 · ONGOING</span>
+                <h3 class="tl-role">Web Developer Intern</h3>
+                <div class="tl-org-row">
+                  <span class="tl-org">N-Vizion Church · Cookeville, TN</span>
+                  <a href="https://n-vizion.org" target="_blank" rel="noopener" class="tl-org-btn mono">VISIT ↗</a>
+                </div>
+                <p>Building and maintaining the church's web presence — designing pages, implementing features, and supporting digital outreach for a growing congregation.</p>
+                <div class="tags"><span>Web Dev</span><span>Design</span><span>Ministry Tech</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-spine" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-body">
+                <span class="tl-when mono">DEC 2025 · ONGOING</span>
+                <h3 class="tl-role">Social Media Manager</h3>
+                <div class="tl-org-row">
+                  <span class="tl-org">ROAR Nation · Christian Media Initiative</span>
+                  <a href="https://roar-nation.carrd.co/" target="_blank" rel="noopener" class="tl-org-btn mono">VISIT ↗</a>
+                </div>
+                <p>Lead content strategy and digital presence — interview formats, publishing workflows, engagement analytics, and conviction-driven messaging that challenges culture while staying biblically grounded.</p>
+                <div class="tags"><span>Content Strategy</span><span>Analytics</span><span>Brand</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-spine" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-body">
+                <span class="tl-when mono">DEC 2022 · ONGOING</span>
+                <h3 class="tl-role">Shift Manager</h3>
+                <div class="tl-org-row">
+                  <span class="tl-org">Starbucks · Cookeville, TN</span>
+                  <a href="https://maps.google.com/?q=Starbucks+South+Willow+Avenue+Cookeville+TN" target="_blank" rel="noopener" class="tl-org-btn mono">MAP ↗</a>
+                </div>
+                <p>Led shifts, assigned tasks, and kept service fast without dropping quality. Handles safe counts &amp; cash policy, and resolves customer and store issues to keep operations smooth.</p>
+                <div class="tags"><span>Leadership</span><span>Cash Handling</span><span>QC</span><span>Customer Service</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-spine" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-body">
+                <span class="tl-when mono">1.5 YEARS · REMOTE</span>
+                <h3 class="tl-role">Student Intern</h3>
+                <div class="tl-org-row"><span class="tl-org">Nitrous Racing Connection · California</span><a href="https://github.com/BryceMani4c/Nitrous-Racing" target="_blank" rel="noopener" class="tl-org-btn mono">REPO ↗</a></div>
+                <p>Built and revised 3D models in Fusion &amp; Inventor to update nitrous plates to spec. Supported design iterations from prototype to final part.</p>
+                <div class="tags"><span>Fusion 360</span><span>Inventor</span><span>CAD</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <div class="tl-spine" aria-hidden="true">
+              <span class="tl-dot"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-body">
+                <span class="tl-when mono">3 YEARS · NATIONAL</span>
+                <h3 class="tl-role">Team Leader</h3>
+                <div class="tl-org-row">
+                  <span class="tl-org">SkillsUSA — Spring Hill High School</span>
+                  <a href="https://www.skillsusa.org" target="_blank" rel="noopener" class="tl-org-btn mono">VISIT ↗</a>
+                </div>
+                <p>Led Engineering Technology &amp; Design for three years — placed nationally every year we competed.</p>
+                <div class="tags"><span>Team Lead</span><span>Engineering Design</span><span>Prototyping</span></div>
+              </div>
+            </div>
+          </div>
+
         </div>
-      </header>
+      </section>
 
-      <div class="card-grid">
-        <a href="https://github.com/BryceMani4c/Nitrous-Racing" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-nrc.jpg" alt="Nitrous Racing Connections">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>Nitrous Racing Connections</h3>
-            <p>Updated legacy 3D models and designed nitrous injectors + accompanying parts for production.</p>
-            <div class="tags">
-              <span>Fusion 360</span><span>Inventor</span><span>CAD</span>
-            </div>
-          </div>
-        </a>
+      <!-- ── SKILLS ─────────────────────────── -->
+      <section id="skills" class="section">
+        <header class="section-head">
+          <span class="section-eyebrow mono">03 / SKILLS &amp; TOOLING</span>
+          <h2 class="section-title">What I reach for first — and where I've shipped real things.</h2>
+        </header>
 
-        <a href="https://github.com/BryceMani4c/DND-Dice-Tower" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-dnd.jpg" alt="DND Dice Tower">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>D&amp;D Dice Tower</h3>
-            <p>A hobbyist build — cosmetic, tactile, and a fun excuse to model cleaner parts in Fusion.</p>
-            <div class="tags">
-              <span>Fusion 360</span><span>Inventor</span><span>CAD</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/X-Vision" target="_blank" rel="noopener" class="card tilt reveal featured">
-          <div class="card-media">
-            <img src="assets/XVisionPrototype.jpg" alt="X-Vision smart football helmet prototype">
-            <span class="card-chip flame"><i class="fa-solid fa-fire"></i> Flagship</span>
-          </div>
-          <div class="card-body">
-            <h3>X-Vision — Smart Football Helmet</h3>
-            <p>Prototype helmet that detects undiagnosed concussions with onboard sensors and a Pi-based processing pipeline.</p>
-            <div class="tags">
-              <span>Raspberry Pi</span><span>Python</span><span>CAD</span><span>Circuitry</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/ParkingGarageSimulator" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-parking.jpg" alt="Parking Garage Simulator">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>Parking Garage Simulator</h3>
-            <p>Build + manage lots to maximize profit — C++ sim backed by linked-list data structures.</p>
-            <div class="tags">
-              <span>C++</span><span>Linked List</span><span>Simulation</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/Cookeville-Weather-Data-Aggregation-Analysis" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-weather.jpg" alt="Cookeville Weather Data Aggregation">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>Cookeville Weather Analyzer</h3>
-            <p>Multi-language pipeline — Shell, C++, Python — that aggregates, formats, and visualizes weather data via GitHub Actions.</p>
-            <div class="tags">
-              <span>Shell</span><span>C++</span><span>Python</span><span>CI/CD</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/Frequency-Analyzer" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-frequency.jpg" alt="Frequency Analyzer">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>Frequency Analyzer</h3>
-            <p>Word-frequency tool wrapped in real DevOps — CMake, unit tests, a shell test runner, and GitHub Actions CI.</p>
-            <div class="tags">
-              <span>C++</span><span>CMake</span><span>GitHub Actions</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/VideoGame-Library" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-VideoGame-Library.jpg" alt="Video Game Library">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>Video Game Library</h3>
-            <p>C++ program that manages a collection — add, remove, search titles on top of clean data structures.</p>
-            <div class="tags">
-              <span>C++</span><span>Data Structures</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/CVRP_Greedy_vs_ClarkeWright_vs_LocalSearch_Synthetic" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-cvrp.png" alt="CVRP Algorithm Comparison runtime chart">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>CVRP Algorithm Comparison</h3>
-            <p>Empirical study of Greedy Nearest Neighbor, Clarke-Wright Savings, and 2-opt Local Search on the Solomon Benchmark for the Capacitated Vehicle Routing Problem.</p>
-            <div class="tags">
-              <span>C++</span><span>Algorithms</span><span>Heuristics</span><span>Benchmarking</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://github.com/BryceMani4c/Resume-Crafter" target="_blank" rel="noopener" class="card tilt reveal">
-          <div class="card-media">
-            <img src="assets/proj-resume-crafter.jpg" alt="Resume Crafter web app preview">
-            <span class="card-chip"><i class="fa-brands fa-github"></i> View repo</span>
-          </div>
-          <div class="card-body">
-            <h3>Resume Crafter</h3>
-            <p>Web app for building tailored resumes — Node.js + Express on SQLite, with AI-powered summary and bullet-point suggestions via the Google Gemini API.</p>
-            <div class="tags">
-              <span>Node.js</span><span>Express</span><span>SQLite</span><span>Gemini AI</span><span>JavaScript</span>
-            </div>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- ========== EXPERIENCE ========== -->
-    <section id="experience" class="section">
-      <header class="section-head reveal">
-        <span class="section-num">02</span>
-        <div>
-          <h2 class="section-title">Work &amp; Leadership</h2>
-          <p class="section-sub">Places that taught me to lead, ship, and stay steady under pressure.</p>
-        </div>
-      </header>
-
-      <div class="timeline">
-        <a href="https://roar-united.carrd.co" target="_blank" rel="noopener" class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-media"><img src="assets/ROARUnited.jpg" alt="ROAR United"></div>
-          <div class="tl-body">
-            <div class="tl-meta">
-              <span class="tl-role">Social Media Manager</span>
-              <span class="tl-where">ROAR United · Christian Media Initiative</span>
-              <span class="tl-span">Ongoing</span>
-            </div>
-            <p>Lead content strategy and digital presence — interview formats, publishing workflows, engagement analytics, and conviction-driven messaging that challenges culture while staying biblically grounded.</p>
-            <div class="tags">
-              <span>Content Strategy</span><span>Analytics</span><span>Brand</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="https://share.google/xNVMoD95xo86R1E19" target="_blank" rel="noopener" class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-media"><img src="assets/exp-starbucks.jpg" alt="Starbucks"></div>
-          <div class="tl-body">
-            <div class="tl-meta">
-              <span class="tl-role">Shift Manager</span>
-              <span class="tl-where">Starbucks · Cookeville, TN</span>
-              <span class="tl-span">3 Years</span>
-            </div>
-            <p>Led shifts, assigned tasks, and kept service fast without dropping quality. Handled safe counts &amp; cash policy, and resolved customer/store issues to keep operations smooth.</p>
-            <div class="tags">
-              <span>Leadership</span><span>Cash Handling</span><span>QC</span><span>Customer Service</span>
-            </div>
-          </div>
-        </a>
-
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-media"><img src="assets/exp-nrc.jpg" alt="Nitrous Racing Connection"></div>
-          <div class="tl-body">
-            <div class="tl-meta">
-              <span class="tl-role">Student Intern</span>
-              <span class="tl-where">Nitrous Racing Connection · California (Remote)</span>
-              <span class="tl-span">1.5 Years</span>
-            </div>
-            <p>Built and revised 3D models in Fusion &amp; Inventor to update nitrous plates to spec. Supported design iterations from prototype to final part.</p>
-            <div class="tags">
-              <span>Fusion 360</span><span>Inventor</span><span>CAD</span>
-            </div>
-          </div>
-        </div>
-
-        <a href="https://www.skillsusa.org" target="_blank" rel="noopener" class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-media"><img src="assets/exp-skillsusa.jpg" alt="SkillsUSA Engineering Project"></div>
-          <div class="tl-body">
-            <div class="tl-meta">
-              <span class="tl-role">Team Leader</span>
-              <span class="tl-where">SkillsUSA — Spring Hill High School</span>
-              <span class="tl-span">3 Years · National every year</span>
-            </div>
-            <p>Led Engineering Technology &amp; Design for three years — placed nationally every year we competed.</p>
-            <div class="tags">
-              <span>Team Lead</span><span>Engineering Design</span><span>Prototyping</span>
-            </div>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- ========== SKILLS ========== -->
-    <section id="skills" class="section">
-      <header class="section-head reveal">
-        <span class="section-num">03</span>
-        <div>
-          <h2 class="section-title">Skills &amp; Tooling</h2>
-          <p class="section-sub">What I reach for first — and where I've shipped real things.</p>
-        </div>
-      </header>
-
-      <div class="skill-grid">
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
-          <div class="skill-text">
+        <div class="skill-grid reveal">
+          <div class="skill-cell">
+            <span class="skill-tag mono">LANG</span>
             <h4>Languages</h4>
             <p>C++, Python, SQL, HTML/CSS, JavaScript</p>
           </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
-          <div class="skill-text">
+          <div class="skill-cell">
+            <span class="skill-tag mono">DATA</span>
             <h4>Data</h4>
             <p>Relational DB design, SQL, schema &amp; query tuning</p>
           </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
-          <div class="skill-text">
+          <div class="skill-cell">
+            <span class="skill-tag mono">SYS</span>
             <h4>Systems</h4>
             <p>Architecture, data structures, system design</p>
           </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-drafting-compass"></i></div>
-          <div class="skill-text">
+          <div class="skill-cell">
+            <span class="skill-tag mono">CAD</span>
             <h4>CAD</h4>
             <p>Fusion 360, Inventor, SolidWorks</p>
           </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
-          <div class="skill-text">
+          <div class="skill-cell">
+            <span class="skill-tag mono">OPS</span>
             <h4>DevOps</h4>
             <p>Git, GitHub Actions, CMake, shell automation</p>
           </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
-          <div class="skill-text">
+          <div class="skill-cell">
+            <span class="skill-tag mono">HW</span>
             <h4>Prototyping</h4>
             <p>3D modeling, electronics, Raspberry Pi, sensors</p>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ========== CERTIFICATIONS ========== -->
-    <section id="certifications" class="section">
-      <header class="section-head reveal">
-        <span class="section-num">04</span>
-        <div>
-          <h2 class="section-title">Certifications &amp; Awards</h2>
-          <p class="section-sub">Proof-of-work from classrooms, competitions, and credentials.</p>
+      <!-- ── CERTIFICATIONS ─────────────────── -->
+      <section id="certifications" class="section">
+        <header class="section-head">
+          <span class="section-eyebrow mono">04 / CERTIFICATIONS &amp; AWARDS</span>
+          <h2 class="section-title">Proof-of-work from classrooms, competitions, and credentials.</h2>
+        </header>
+
+        <div class="cert-grid">
+
+          <!-- SkillsUSA — National -->
+          <div class="cert-tile reveal">
+            <div class="cert-tile-top">
+              <div class="cert-provider">
+                <svg class="cert-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <!-- Gear + torch motif -->
+                  <circle cx="10" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="10" cy="13" r="1.5"/>
+                  <rect x="9.2" y="7.5" width="1.6" height="2" rx="0.3"/>
+                  <rect x="9.2" y="16.5" width="1.6" height="2" rx="0.3"/>
+                  <rect x="6" y="12.2" width="2" height="1.6" rx="0.3"/>
+                  <rect x="12" y="12.2" width="2" height="1.6" rx="0.3"/>
+                  <!-- Torch flame -->
+                  <path d="M10 7.5 V3.5" stroke="currentColor" stroke-width="1.2"/>
+                  <path d="M8.5 5.5 Q10 2 11.5 5.5 Q10.5 4.5 10 6 Q9.5 4.5 8.5 5.5Z"/>
+                  <!-- Stars -->
+                  <polygon points="3,4 3.5,5.6 5.2,5.6 3.9,6.5 4.3,8 3,7 1.7,8 2.1,6.5 0.8,5.6 2.5,5.6" transform="scale(0.7) translate(1,1)"/>
+                </svg>
+                <span class="cert-provider-name mono">SKILLSUSA</span>
+              </div>
+              <span class="cert-year mono">2017 – 2019</span>
+            </div>
+            <h3 class="cert-name">National Competitor</h3>
+            <p class="cert-detail">Engineering Technology &amp; Design — placed nationally all three years. Represented Tennessee at the SkillsUSA National Championships.</p>
+            <div class="tags">
+              <span>Engineering Design</span><span>Team Lead</span><span>Prototyping</span><span>National</span>
+            </div>
+            <div class="cert-links">
+              <a href="assets/SkillPoint-1.png" target="_blank" rel="noopener" class="cert-link mono">2017 CERT ↗</a>
+              <a href="assets/SkillPoint2018-1.png" target="_blank" rel="noopener" class="cert-link mono">2018 CERT ↗</a>
+              <a href="assets/skillpoint2019-1.png" target="_blank" rel="noopener" class="cert-link mono">2019 CERT ↗</a>
+            </div>
+          </div>
+
+          <!-- GitKraken -->
+          <div class="cert-tile reveal">
+            <div class="cert-tile-top">
+              <div class="cert-provider">
+                <svg class="cert-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <!-- Git branch icon -->
+                  <circle cx="5" cy="4" r="2" fill="currentColor"/>
+                  <circle cx="5" cy="16" r="2" fill="currentColor"/>
+                  <circle cx="15" cy="7" r="2" fill="currentColor"/>
+                  <path d="M5 6 V10 Q5 14 5 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M5 6 Q5 7 9 7 L13 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span class="cert-provider-name mono">GITKRAKEN</span>
+              </div>
+              <span class="cert-year mono">2025</span>
+            </div>
+            <h3 class="cert-name">Git Certification</h3>
+            <p class="cert-detail">Verified proficiency in Git workflows — branching, merging, rebasing, and collaborative version-control best practices.</p>
+            <div class="tags">
+              <span>Git</span><span>Version Control</span><span>DevOps</span>
+            </div>
+            <div class="cert-links">
+              <a href="assets/GitKraken-1.png" target="_blank" rel="noopener" class="cert-link mono">VIEW CERTIFICATE ↗</a>
+            </div>
+          </div>
+
+          <!-- LinkedIn Learning — Ethics in Tech -->
+          <div class="cert-tile reveal">
+            <div class="cert-tile-top">
+              <div class="cert-provider">
+                <svg class="cert-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <!-- LinkedIn "in" icon -->
+                  <rect x="1" y="1" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="4" y="8" width="2.5" height="8"/>
+                  <circle cx="5.25" cy="5.25" r="1.5"/>
+                  <path d="M9 8 V16 M9 11 Q9 8 13 8 Q16 8 16 11 V16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="cert-provider-name mono">LINKEDIN LEARNING</span>
+              </div>
+              <span class="cert-year mono">OCT 2025</span>
+            </div>
+            <h3 class="cert-name">Ethics in Technology</h3>
+            <p class="cert-detail">A Guide to Understanding Ethics in Technology — explores responsible AI, data privacy, digital rights, and engineering accountability.</p>
+            <div class="tags">
+              <span>Tech Ethics</span><span>AI Responsibility</span><span>Data Privacy</span>
+            </div>
+            <div class="cert-links">
+              <a href="assets/CertificateOfCompletion_A_Guide_to_Understanding_Ethics_in_Technology.png" target="_blank" rel="noopener" class="cert-link mono">VIEW CERTIFICATE ↗</a>
+            </div>
+          </div>
+
+          <!-- CITI Program -->
+          <div class="cert-tile reveal">
+            <div class="cert-tile-top">
+              <div class="cert-provider">
+                <svg class="cert-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <!-- Document / research icon -->
+                  <rect x="3" y="1.5" width="11" height="14" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 6 H11 M6 9 H11 M6 12 H9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <circle cx="15.5" cy="14.5" r="3.5" fill="currentColor" stroke="none"/>
+                  <path d="M14.5 14.5 H16.5 M15.5 13.5 V15.5" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+                <span class="cert-provider-name mono">CITI PROGRAM</span>
+              </div>
+              <span class="cert-year mono">2025</span>
+            </div>
+            <h3 class="cert-name">Research Ethics Certification</h3>
+            <p class="cert-detail">Collaborative Institutional Training Initiative — covers human subjects research protections, IRB protocols, and responsible research conduct.</p>
+            <div class="tags">
+              <span>Research Ethics</span><span>IRB</span><span>Academic CS</span>
+            </div>
+          </div>
+
         </div>
-      </header>
+      </section>
 
-      <div class="cert-wrap reveal">
-        <button class="cert-arrow left" aria-label="Previous certification">
-          <i class="fa-solid fa-chevron-left"></i>
-        </button>
+      <!-- ── CONNECT ─────────────────────────── -->
+      <section id="connect" class="section">
+        <header class="section-head">
+          <span class="section-eyebrow mono">05 / CONNECT</span>
+          <h2 class="section-title">Internships, collaborations, or a good conversation.</h2>
+        </header>
 
-        <div class="cert-gallery" id="certGallery" aria-label="Certifications and Awards">
-          <a class="cert-card" href="assets/SkillPoint-1.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/SkillPoint-1.png" alt="SkillsUSA SkillPoint Award">
-            <span class="cert-label">SkillsUSA · SkillPoint</span>
+        <!-- Email hero CTA -->
+        <a class="connect-email-hero reveal" href="mailto:Bryson.A.Bargas@gmail.com" aria-label="Send email to Bryson Bargas">
+          <div class="ceh-left">
+            <span class="ceh-label mono">
+              <span class="status-dot" aria-hidden="true"></span>
+              INBOX OPEN
+            </span>
+            <span class="ceh-address">Bryson.A.Bargas@gmail.com</span>
+            <span class="ceh-sub mono">INTERNSHIPS &nbsp;&middot;&nbsp; COLLABS &nbsp;&middot;&nbsp; CONVERSATIONS</span>
+          </div>
+          <span class="ceh-cta mono">SEND MESSAGE <span class="ceh-arrow" aria-hidden="true">&#8594;</span></span>
+        </a>
+
+        <!-- Social cards grid -->
+        <div class="connect-social-grid" role="list">
+          <a class="csg-card reveal" href="https://github.com/BryceMani4c" target="_blank" rel="noopener" role="listitem" aria-label="GitHub profile">
+            <i class="fab fa-github csg-icon" aria-hidden="true"></i>
+            <span class="csg-platform mono">GITHUB</span>
+            <span class="csg-handle">BryceMani4c</span>
           </a>
-          <a class="cert-card" href="assets/SkillPoint2018-1.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/SkillPoint2018-1.png" alt="SkillsUSA SkillPoint Award 2018">
-            <span class="cert-label">SkillsUSA · 2018</span>
+          <a class="csg-card reveal" href="https://www.linkedin.com/in/brysonbargas" target="_blank" rel="noopener" role="listitem" aria-label="LinkedIn profile">
+            <i class="fab fa-linkedin csg-icon" aria-hidden="true"></i>
+            <span class="csg-platform mono">LINKEDIN</span>
+            <span class="csg-handle">brysonbargas</span>
           </a>
-          <a class="cert-card" href="assets/skillpoint2019-1.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/skillpoint2019-1.png" alt="SkillsUSA SkillPoint Award 2019">
-            <span class="cert-label">SkillsUSA · 2019</span>
+          <a class="csg-card reveal" href="https://www.instagram.com/brycemaniac" target="_blank" rel="noopener" role="listitem" aria-label="Instagram profile">
+            <i class="fab fa-instagram csg-icon" aria-hidden="true"></i>
+            <span class="csg-platform mono">INSTAGRAM</span>
+            <span class="csg-handle">@Brycemaniac</span>
           </a>
-          <a class="cert-card" href="assets/GitKraken-1.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/GitKraken-1.png" alt="GitKraken Certification">
-            <span class="cert-label">GitKraken Certified</span>
-          </a>
-          <a class="cert-card" href="assets/CertificateOfCompletion_A_Guide_to_Understanding_Ethics_in_Technology.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/CertificateOfCompletion_A_Guide_to_Understanding_Ethics_in_Technology.png" alt="Ethics in Technology Certificate">
-            <span class="cert-label">Ethics in Tech</span>
-          </a>
-          <a class="cert-card" href="assets/CertificateOfCompletion_Nano_Tips_for_Landing_Your_Dream_Internship_with_Sho_Dewan.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/CertificateOfCompletion_Nano_Tips_for_Landing_Your_Dream_Internship_with_Sho_Dewan.png" alt="Nano Tips Internship Certificate">
-            <span class="cert-label">Internship Nano Tips</span>
-          </a>
-          <a class="cert-card" href="assets/LinkedInLearning_Rock_Your_linkedin_Profile-1.png" target="_blank" rel="noopener">
-            <img class="cert-img" src="assets/LinkedInLearning_Rock_Your_linkedin_Profile-1.png" alt="Rock Your LinkedIn Profile Certificate">
-            <span class="cert-label">LinkedIn Profile</span>
+          <a class="csg-card reveal" href="https://www.facebook.com/Brycemaniac" target="_blank" rel="noopener" role="listitem" aria-label="Facebook profile">
+            <i class="fab fa-facebook csg-icon" aria-hidden="true"></i>
+            <span class="csg-platform mono">FACEBOOK</span>
+            <span class="csg-handle">Brycemaniac</span>
           </a>
         </div>
 
-        <button class="cert-arrow right" aria-label="Next certification">
-          <i class="fa-solid fa-chevron-right"></i>
-        </button>
-      </div>
-    </section>
+      </section>
 
-    <!-- ========== CONNECT ========== -->
-    <section id="connect" class="section connect-section">
-      <header class="section-head reveal center">
-        <span class="section-num">05</span>
-        <div>
-          <h2 class="section-title">Let's connect</h2>
-          <p class="section-sub">Internships, collaborations, or a good conversation — my inbox is open.</p>
+    </main>
+
+    <!-- ═══════════════════════════════════════
+         RIGHT PANEL — Live Metrics
+    ════════════════════════════════════════ -->
+    <aside class="sidebar-right" aria-label="Live metrics panel">
+      <div class="rp-header">
+        <span class="rp-dot" aria-hidden="true"></span>
+        <span class="mono">LIVE METRICS</span>
+        <button class="rp-collapse" id="rpCollapse" aria-label="Collapse panel" aria-expanded="true">−</button>
+      </div>
+
+      <div class="rp-body" id="rpBody">
+
+        <div class="rp-group">
+          <div class="rp-metric">
+            <span class="rp-lbl mono">STUDENT</span>
+            <span class="rp-val green">TENNESSEE TECH</span>
+          </div>
+          <div class="rp-metric">
+            <span class="rp-lbl mono">MAJOR</span>
+            <span class="rp-val green">COMP SCI</span>
+          </div>
+          <div class="rp-metric">
+            <span class="rp-lbl mono">LOCATION</span>
+            <span class="rp-val">COOKEVILLE, TN</span>
+          </div>
         </div>
-      </header>
 
-      <div class="connect-card reveal">
-        <a class="social-btn" href="mailto:Bryson.A.Bargas@gmail.com"><i class="fas fa-envelope"></i><span>Email</span></a>
-        <a class="social-btn" href="https://github.com/BryceMani4c" target="_blank" rel="noopener"><i class="fab fa-github"></i><span>GitHub</span></a>
-        <a class="social-btn" href="https://www.linkedin.com/in/brysonbargas" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
-        <a class="social-btn" href="https://www.instagram.com/brycemaniac" target="_blank" rel="noopener"><i class="fab fa-instagram"></i><span>Instagram</span></a>
-        <a class="social-btn" href="https://www.facebook.com/Brycemaniac" target="_blank" rel="noopener"><i class="fab fa-facebook"></i><span>Facebook</span></a>
+        <div class="rp-rule"></div>
+
+        <div class="rp-group">
+          <div class="rp-metric">
+            <span class="rp-lbl mono">PROJ_SHIPPED</span>
+            <span class="rp-val large mono counter" data-target="9">0</span>
+          </div>
+          <div class="rp-metric">
+            <span class="rp-lbl mono">ROLES_HELD</span>
+            <span class="rp-val large mono counter" data-target="5">0</span>
+          </div>
+          <div class="rp-metric">
+            <span class="rp-lbl mono">LEAD_YEARS</span>
+            <span class="rp-val large mono counter" data-target="8">0</span>
+          </div>
+        </div>
+
+        <div class="rp-rule"></div>
+
+        <div class="rp-group">
+          <div class="rp-metric">
+            <span class="rp-lbl mono">CURRENT_MODE</span>
+            <span class="rp-val green blink-val">BUILDING</span>
+          </div>
+          <div class="rp-metric">
+            <span class="rp-lbl mono">OPEN_TO</span>
+            <span class="rp-val">INTERNSHIPS</span>
+          </div>
+        </div>
+
+        <div class="rp-rule"></div>
+
+        <div class="rp-sparkline">
+          <span class="rp-lbl mono">PROJECTS · OVER TIME</span>
+          <canvas id="sparkline" aria-hidden="true"></canvas>
+        </div>
+
+        <div class="rp-rule"></div>
+
+        <div class="rp-sys">
+          <span class="rp-lbl mono">SYSTEM NAVIGATION</span>
+          <div class="rp-sys-grid">
+            <a href="#hero" class="sys-btn active" data-sys-section="hero">
+              <i class="fa-solid fa-circle-dot" aria-hidden="true"></i>
+              <span class="mono">OVERVIEW</span>
+            </a>
+            <a href="#projects" class="sys-btn" data-sys-section="projects">
+              <i class="fa-solid fa-folder" aria-hidden="true"></i>
+              <span class="mono">PROJECTS</span>
+            </a>
+            <a href="#experience" class="sys-btn" data-sys-section="experience">
+              <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+              <span class="mono">WORK</span>
+            </a>
+            <a href="#connect" class="sys-btn" data-sys-section="connect">
+              <i class="fa-solid fa-link" aria-hidden="true"></i>
+              <span class="mono">CONNECT</span>
+            </a>
+          </div>
+        </div>
+
       </div>
-    </section>
-  </main>
+    </aside>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div>
-        <span class="brand-mark small">BB</span>
-        <span>Bryson Bargas</span>
-      </div>
-      <p class="copyright">© <span id="year">2026</span> · Designed &amp; built with HTML, CSS, JS</p>
-    </div>
-  </footer>
+  </div><!-- .layout -->
 
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fa-solid fa-arrow-up"></i>
-  </button>
-
-  <script src="script.js?v=2026-04-22"></script>
+  <script src="script.js"></script>
 </body>
 </html>
